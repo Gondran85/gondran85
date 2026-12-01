@@ -94,7 +94,7 @@
   [![Gmail](https://img.shields.io/badge/Gmail-6e3a5d?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:gondran.jefferson@gmail.com)
   [![Instagram](https://img.shields.io/badge/Instagram-6e3a5d?style=for-the-badge&logo=instagram&logoColor=fff)](https://www.instagram.com/gondran85/)
   [![Discord](https://img.shields.io/badge/Discord-6e3a5d?style=for-the-badge&logo=discord&logoColor=fff)](https://discord.gg/8kc8HqXVw2)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-6e3a5d?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/jefferson-santos-2136b2264/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-6e3a5d?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/jefferson-gondran/)
 
 </div>
 
